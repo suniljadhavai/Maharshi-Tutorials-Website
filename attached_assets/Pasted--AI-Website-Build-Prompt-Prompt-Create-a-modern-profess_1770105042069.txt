@@ -1,0 +1,138 @@
+
+
+
+
+---
+
+### 🌟 AI Website Build Prompt
+
+> **Prompt:**
+>
+> Create a **modern, professional, student-friendly and parent-trustworthy educational institute website** for **Maharshi Tutorials**, an established coaching center in Pune.
+>
+> ### 🎓 Institute Details
+>
+> * **Name:** Maharshi Tutorials
+> * **Category:** Education Center / Coaching Institute
+> * **Rating:** ⭐ 4.5 (57 Google Reviews)
+> * **Address:** 1989, Pune Nagar Rd, Khandve Nagar, Wagholi, Pune, Maharashtra 412207
+> * **Location Code:** HXF4+26 Pune, Maharashtra
+> * **Timings:** Open · Closes at 7:00 PM
+>
+> ---
+>
+> ### 🏆 Highlight Achievements (From Institute Banner)
+>
+> Prominently showcase student success and results using a **Results & Achievements section** inspired by the institute banner:
+>
+> * **CET, NEET & JEE Highest Results**
+> * **Aditya** – 99.90 Percentile (MH-CET Result)
+> * **Aabhran** – 113 All India Rank (NEET Result)
+> * **Souvik** – 95.00 Percentile (JEE Result)
+>
+> Add a **visual results section** with student cards, rank highlights, and celebratory design elements to build trust among parents.
+>
+> ---
+>
+> ### 🎯 Target Audience
+>
+> * School & junior college **students**
+> * **Parents** looking for reliable, result-oriented coaching
+>
+> Design should feel:
+>
+> * Motivating and energetic for students
+> * Safe, credible, and professional for parents
+>
+> ---
+>
+> ### 🧑‍🏫 Key Strengths to Communicate
+>
+> * Experienced and supportive teachers
+> * Strong conceptual foundation building
+> * Mentorship-focused teaching approach
+> * Proven long-term student success
+>
+> ---
+>
+> ### ⭐ Reviews Section (Use Real Review Tone)
+>
+> Include a **Testimonials / Reviews section** inspired by Google reviews:
+>
+> * “Teachers are very good and experienced and I really enjoyed studies.”
+> * “My child has had a wonderful experience; teachers are knowledgeable, supportive, and enthusiastic.”
+> * “They are not just instructors but mentors who guide and inspire students every day.”
+>
+> Display rating badges like **⭐ 4.5/5 from 57+ students & parents**.
+>
+> ---
+>
+> ### 🧱 Website Sections Required
+>
+> 1. **Hero Section**
+>
+>    * Headline: *“Building Strong Academic Foundations for a Brighter Future”*
+>    * Subheading: CET | NEET | JEE Focused Coaching
+>    * Call-to-Action buttons:
+>
+>      * “Enroll Now”
+>      * “Book a Free Counseling Session”
+> 2. **About Maharshi Tutorials**
+>
+>    * Mission-driven explanation
+>    * Emphasis on clarity of concepts, discipline, and consistent results
+> 3. **Courses Offered**
+>
+>    * CET Preparation
+>    * NEET Preparation
+>    * JEE Preparation
+>    * Foundation Courses (School Level)
+> 4. **Results & Achievements**
+>
+>    * Highlight top ranks & percentiles
+>    * Student photos/cards (inspired by banner design)
+> 5. **Why Choose Us**
+>
+>    * Experienced faculty
+>    * Personal attention
+>    * Strong student-teacher bond
+>    * Excellent reviews & trust
+> 6. **Testimonials**
+>
+>    * Student & parent reviews with star ratings
+> 7. **Location & Contact**
+>
+>    * Google Maps embed
+>    * Address & timings
+>    * CTA: “Visit Our Center”
+> 8. **Footer**
+>
+>    * Institute name
+>    * Address
+>    * Quick links
+>    * “Admission Open” message
+>
+> ---
+>
+> ### 🎨 Design & UI Guidelines
+>
+> * Clean, modern, **education-focused design**
+> * Use **blue, white, and yellow** tones for trust & positivity
+> * Smooth animations and hover effects
+> * Mobile-first & responsive
+> * Easy readability for parents
+>
+> ---
+>
+> ### 🛠 Tech Requirements
+>
+> * Frontend-only website
+> * Clean HTML, CSS, JavaScript (or React if supported)
+> * SEO-friendly structure
+> * Fast loading and accessible
+>
+> ---
+>
+> Overall, the website should feel **credible, inspiring, and admission-focused**, making parents confident and students excited to join Maharshi Tutorials.
+
+--- 
