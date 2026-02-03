@@ -20,34 +20,42 @@ export default function Home() {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="relative pt-20 pb-32 bg-slate-900 overflow-hidden">
-        {/* Abstract Background */}
-        <div className="absolute inset-0 opacity-20 bg-[radial-gradient(#FBC02D_1px,transparent_1px)] [background-size:16px_16px]"></div>
-        <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/20 to-transparent blur-3xl"></div>
+      <section className="relative pt-24 pb-40 bg-slate-950 overflow-hidden">
+        {/* Animated Background Blobs */}
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/20 rounded-full blur-[120px] -mr-40 -mt-40 animate-pulse"></div>
+        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-secondary/10 rounded-full blur-[120px] -ml-40 -mb-40"></div>
+        <div className="absolute inset-0 opacity-[0.03] bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
 
         <div className="container-padding relative z-10">
-          <div className="max-w-3xl">
+          <div className="max-w-4xl mx-auto text-center">
             <motion.div 
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
+              transition={{ duration: 0.8, ease: "easeOut" }}
             >
-              <span className="text-secondary font-bold tracking-wider uppercase mb-4 block">Excellence in Education</span>
-              <h1 className="text-5xl md:text-7xl font-display font-bold text-white mb-6 leading-tight">
-                Shape Your Future With <span className="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-yellow-200">Maharshi</span>
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-secondary font-bold text-xs uppercase tracking-[0.2em] mb-8 backdrop-blur-sm">
+                <Trophy className="h-3.5 w-3.5" />
+                <span>#1 Rated Coaching in Wagholi</span>
+              </div>
+              
+              <h1 className="text-6xl md:text-8xl font-display font-black text-white mb-8 leading-[1.1] tracking-tighter">
+                Master the <span className="text-transparent bg-clip-text bg-gradient-to-r from-secondary via-yellow-200 to-secondary animate-gradient-x">Concepts</span>, Conquer the Exams
               </h1>
-              <p className="text-xl text-slate-300 mb-8 max-w-2xl leading-relaxed">
-                Premier coaching for JEE, NEET, and MH-CET. We transform potential into performance with rigorous training and personal attention.
+              
+              <p className="text-xl md:text-2xl text-slate-400 mb-12 max-w-2xl mx-auto leading-relaxed font-medium">
+                Premier coaching for <span className="text-white">JEE, NEET, and MH-CET</span>. We bridge the gap between hard work and smart success.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              
+              <div className="flex flex-col sm:flex-row gap-6 justify-center">
                 <Link href="/courses">
-                  <Button size="lg" className="bg-primary hover:bg-primary/90 text-lg px-8 py-6 rounded-xl">
-                    Explore Courses
+                  <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-black text-lg px-10 py-7 rounded-2xl shadow-2xl shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-1 transition-all group">
+                    Explore Our Courses
+                    <ArrowRight className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-1" />
                   </Button>
                 </Link>
                 <Link href="/contact">
-                  <Button size="lg" variant="outline" className="text-white border-white/20 hover:bg-white/10 text-lg px-8 py-6 rounded-xl">
-                    Book a Free Demo
+                  <Button size="lg" variant="outline" className="text-white border-white/20 hover:bg-white/10 font-bold text-lg px-10 py-7 rounded-2xl backdrop-blur-sm">
+                    Book Free Demo
                   </Button>
                 </Link>
               </div>
@@ -55,6 +63,30 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Trust Bar */}
+      <div className="relative z-20 -mt-12 mb-12">
+        <div className="container-padding">
+          <div className="bg-white rounded-3xl p-8 shadow-2xl border border-slate-100 grid grid-cols-2 md:grid-cols-4 gap-8 divide-x-0 md:divide-x divide-slate-100">
+            <div className="text-center px-4">
+              <div className="text-3xl font-black text-primary mb-1">99.90</div>
+              <div className="text-xs font-bold text-slate-500 uppercase tracking-widest">Highest %ile</div>
+            </div>
+            <div className="text-center px-4">
+              <div className="text-3xl font-black text-primary mb-1">AIR 113</div>
+              <div className="text-xs font-bold text-slate-500 uppercase tracking-widest">Top NEET Rank</div>
+            </div>
+            <div className="text-center px-4">
+              <div className="text-3xl font-black text-primary mb-1">4.5/5</div>
+              <div className="text-xs font-bold text-slate-500 uppercase tracking-widest">Google Rating</div>
+            </div>
+            <div className="text-center px-4">
+              <div className="text-3xl font-black text-primary mb-1">1000+</div>
+              <div className="text-xs font-bold text-slate-500 uppercase tracking-widest">Alumni Network</div>
+            </div>
+          </div>
+        </div>
+      </div>
 
       {/* Features Grid */}
       <section className="py-20 bg-white">

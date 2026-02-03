@@ -2,6 +2,7 @@ import { Link, useLocation } from "wouter";
 import { useState } from "react";
 import { Menu, X, Phone, GraduationCap } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -16,38 +17,41 @@ export function Navbar() {
   ];
 
   return (
-    <nav className="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-md border-b border-gray-100 shadow-sm">
+    <nav className="sticky top-0 z-50 w-full bg-white/70 backdrop-blur-xl border-b border-gray-100/50 shadow-sm transition-all duration-300">
       <div className="container-padding flex h-20 items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2 group cursor-pointer">
-          <div className="bg-primary/10 p-2 rounded-lg group-hover:bg-primary/20 transition-colors">
-            <GraduationCap className="h-8 w-8 text-primary" />
+        <Link href="/" className="flex items-center gap-3 group cursor-pointer">
+          <div className="bg-primary/10 p-2.5 rounded-xl group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-inner">
+            <GraduationCap className="h-7 w-7 transition-transform group-hover:scale-110" />
           </div>
           <div className="flex flex-col">
-            <span className="font-display font-bold text-xl leading-none text-slate-900">Maharshi</span>
-            <span className="text-xs font-medium text-muted-foreground tracking-widest uppercase">Tutorials</span>
+            <span className="font-display font-black text-2xl tracking-tighter leading-none text-slate-900 group-hover:text-primary transition-colors">Maharshi</span>
+            <span className="text-[10px] font-bold text-primary tracking-[0.2em] uppercase opacity-80">Tutorials</span>
           </div>
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-10">
           {links.map((link) => (
             <Link key={link.href} href={link.href}>
               <span 
-                className={`text-sm font-medium transition-colors hover:text-primary cursor-pointer relative py-1
-                  ${location === link.href ? "text-primary font-semibold" : "text-muted-foreground"}
+                className={`text-sm font-semibold transition-all hover:text-primary cursor-pointer relative py-2
+                  ${location === link.href ? "text-primary" : "text-slate-600"}
                 `}
               >
                 {link.label}
                 {location === link.href && (
-                  <span className="absolute bottom-0 left-0 w-full h-0.5 bg-primary rounded-full" />
+                  <motion.span 
+                    layoutId="nav-underline"
+                    className="absolute -bottom-1 left-0 w-full h-0.5 bg-primary rounded-full" 
+                  />
                 )}
               </span>
             </Link>
           ))}
           <Button 
             variant="default" 
-            className="bg-secondary hover:bg-secondary/90 text-secondary-foreground font-semibold shadow-lg shadow-secondary/20"
+            className="bg-primary hover:bg-primary/90 text-white font-bold px-6 rounded-full shadow-lg shadow-primary/20 hover:shadow-primary/30 hover:-translate-y-0.5 transition-all"
             onClick={() => window.location.href = '/contact'}
           >
             Enroll Now

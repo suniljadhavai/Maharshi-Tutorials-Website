@@ -75,7 +75,16 @@
 
 /* Custom Utilities */
 .text-gradient {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-700 to-blue-500;
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-700 via-blue-600 to-blue-500;
+}
+
+.glass-card {
+  @apply bg-white/70 backdrop-blur-lg border border-white/20 shadow-xl;
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at top right, hsl(var(--primary) / 0.15), transparent),
+              radial-gradient(circle at bottom left, hsl(var(--secondary) / 0.1), transparent);
 }
 
 .container-padding {
